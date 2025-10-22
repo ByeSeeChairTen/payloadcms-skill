@@ -1,0 +1,13 @@
+# PayloadCMS Documentation Cache
+# These docs are auto-cloned on first use
+docs/
+
+# macOS
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
+
+# Logs
+*.log
